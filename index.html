@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>TamiSim – Oman's Premier Simulator Gaming Experience</title>
+  <meta name="description"
+    content="TamiSim is Oman's #1 simulator gaming destination in Muscat. Racing, Flight, VR, and Motorbike simulators. Book your experience today!" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Rajdhani:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="logo">TAMI<span>SIM</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#simulators">Simulators</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#pricing" class="btn-primary nav-cta">Book Now</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about">About</a>
+      <a href="#simulators">Simulators</a>
+      <a href="#experience">Experience</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#events">Events</a>
+      <a href="#contact">Contact</a>
+      <a href="#pricing" class="btn-primary">Book Now</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg" style="background-image:url('hero_simulator.png')"></div>
+    <div class="hero-overlay"></div>
+    <canvas id="particles"></canvas>
+    <div class="hero-content">
+      <div class="hero-badge">🇴🇲 Oman's #1 Simulator Destination</div>
+      <h1 class="hero-title">Feel Every<br /><span class="gradient-text">Heart-Pounding</span><br />Moment</h1>
+      <p class="hero-sub">Experience ultra-realistic racing, flight, VR &amp; motorbike simulators in the heart of
+        Muscat. Where adrenaline meets technology.</p>
+      <div class="hero-btns">
+        <a href="#simulators" class="btn-primary pulse">Explore Simulators</a>
+        <a href="#pricing" class="btn-ghost">Book a Session →</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><span class="hnum" data-target="15">0</span><span>+</span>
+          <p>Simulators</p>
+        </div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><span class="hnum" data-target="50000">0</span><span>+</span>
+          <p>Sessions Completed</p>
+        </div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><span class="hnum" data-target="98">0</span><span>%</span>
+          <p>Satisfaction Rate</p>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-indicator"><span></span></a>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>🏎️ F1 Racing Simulator</span><span>✈️ Flight Simulator</span><span>🥽 VR Arena</span><span>🏍️ Motorbike
+        Sim</span><span>🚗 Rally Simulator</span><span>🎮 Esports Zone</span><span>🏆 Weekly Tournaments</span><span>🎉
+        Corporate Events</span>
+      <span>🏎️ F1 Racing Simulator</span><span>✈️ Flight Simulator</span><span>🥽 VR Arena</span><span>🏍️ Motorbike
+        Sim</span><span>🚗 Rally Simulator</span><span>🎮 Esports Zone</span><span>🏆 Weekly Tournaments</span><span>🎉
+        Corporate Events</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img-wrap">
+          <img src="oman_skyline.png" alt="Muscat Oman" class="about-img" />
+          <div class="about-badge-card">
+            <div class="abc-icon">🏅</div>
+            <div>
+              <strong>Founded 2019</strong>
+              <p>Muscat, Oman</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <div class="section-tag">Who We Are</div>
+          <h2 class="section-title">Oman's Most Immersive<br /><span class="gradient-text">Simulator Experience</span>
+          </h2>
+          <p>TamiSim was born from a passion for motorsport and cutting-edge technology. Founded in Muscat in 2019, we
+            set out to create Oman's most thrilling simulator gaming destination — a place where beginners, enthusiasts,
+            and professional drivers can all push their limits without limits.</p>
+          <p>Our state-of-the-art facility in the heart of Muscat features 15+ professional-grade simulators spanning
+            racing, aviation, virtual reality, and off-road experiences. We combine world-class hardware with locally
+            inspired content, including Omani desert rally tracks and Arabian Gulf coastal flights.</p>
+          <div class="about-features">
+            <div class="af-item">
+              <div class="af-icon">⚡</div>
+              <div><strong>Pro-Grade Hardware</strong>
+                <p>Fanatec, D-BOX motion platforms</p>
+              </div>
+            </div>
+            <div class="af-item">
+              <div class="af-icon">🌍</div>
+              <div><strong>Local &amp; Global Tracks</strong>
+                <p>Oman, UAE, F1 circuits worldwide</p>
+              </div>
+            </div>
+            <div class="af-item">
+              <div class="af-icon">🎓</div>
+              <div><strong>Certified Coaches</strong>
+                <p>FIA-trained instructors on staff</p>
+              </div>
+            </div>
+            <div class="af-item">
+              <div class="af-icon">👨‍👩‍👧</div>
+              <div><strong>All Ages Welcome</strong>
+                <p>Family-friendly &amp; adult sessions</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIMULATORS -->
+  <section id="simulators">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Our Machines</div>
+        <h2 class="section-title">Choose Your <span class="gradient-text">Simulator</span></h2>
+        <p class="section-sub">Every simulator is calibrated for maximum realism. Feel the g-forces, hear every screech,
+          and live the thrill.</p>
+      </div>
+      <div class="sims-grid">
+
+        <div class="sim-card" id="sim-racing">
+          <div class="sim-img-wrap"><img src="racing_simulator.png" alt="F1 Racing Simulator" />
+            <div class="sim-badge">Most Popular</div>
+          </div>
+          <div class="sim-info">
+            <div class="sim-icon">🏎️</div>
+            <h3>F1 Racing Simulator</h3>
+            <p>Strap into a full carbon-fiber F1 seat with a Fanatec DD2 direct drive wheel. Triple 27" curved screens
+              deliver a 180° field of view. Choose from 70+ official circuits including Yas Marina and Bahrain
+              International.</p>
+            <ul class="sim-specs">
+              <li><span>Motion</span> D-BOX 4-axis platform</li>
+              <li><span>Screens</span> 3× 27" 165Hz curved</li>
+              <li><span>Wheel</span> Fanatec DD2 + Formula Hub</li>
+              <li><span>Pedals</span> Heusinkveld Sprint Pro</li>
+              <li><span>Software</span> F1 2024, Assetto Corsa Comp.</li>
+            </ul>
+            <div class="sim-price">From <strong>5 OMR</strong> / 30 min</div>
+            <a href="#pricing" class="btn-primary">Book Now</a>
+          </div>
+        </div>
+
+        <div class="sim-card" id="sim-flight">
+          <div class="sim-img-wrap"><img src="flight_simulator.png" alt="Flight Simulator" />
+            <div class="sim-badge sim-badge-blue">Premium</div>
+          </div>
+          <div class="sim-info">
+            <div class="sim-icon">✈️</div>
+            <h3>Flight Simulator</h3>
+            <p>Pilot a Boeing 737 or Airbus A320 through the skies above Muscat, the Hajar Mountains, and beyond. Our
+              full-motion aviation simulator is used by real student pilots for visual proficiency training.</p>
+            <ul class="sim-specs">
+              <li><span>Motion</span> 6-DOF electric platform</li>
+              <li><span>Visuals</span> 180° 4K wrap display</li>
+              <li><span>Cockpit</span> Certified replica instruments</li>
+              <li><span>Aircraft</span> B737, A320, Cessna 172</li>
+              <li><span>Software</span> X-Plane 12, MSFS 2024</li>
+            </ul>
+            <div class="sim-price">From <strong>10 OMR</strong> / 30 min</div>
+            <a href="#pricing" class="btn-primary">Book Now</a>
+          </div>
+        </div>
+
+        <div class="sim-card" id="sim-vr">
+          <div class="sim-img-wrap"><img src="vr_simulator.png" alt="VR Arena" />
+            <div class="sim-badge sim-badge-purple">New!</div>
+          </div>
+          <div class="sim-info">
+            <div class="sim-icon">🥽</div>
+            <h3>VR Arena</h3>
+            <p>Step into a free-roam 10×10m tracked VR arena with cutting-edge haptic suits. Battle zombies, explore
+              alien worlds, or compete in zero-gravity sports. Groups of up to 4 players simultaneously.</p>
+            <ul class="sim-specs">
+              <li><span>Headset</span> Meta Quest Pro + PC-VR</li>
+              <li><span>Haptics</span> bHaptics TactSuit X40</li>
+              <li><span>Area</span> 10m × 10m free-roam</li>
+              <li><span>Players</span> Up to 4 simultaneous</li>
+              <li><span>Library</span> 50+ VR experiences</li>
+            </ul>
+            <div class="sim-price">From <strong>7 OMR</strong> / 30 min</div>
+            <a href="#pricing" class="btn-primary">Book Now</a>
+          </div>
+        </div>
+
+        <div class="sim-card" id="sim-moto">
+          <div class="sim-img-wrap"><img src="motorbike_simulator.png" alt="Motorbike Simulator" /></div>
+          <div class="sim-info">
+            <div class="sim-icon">🏍️</div>
+            <h3>Desert Rally Moto Sim</h3>
+            <p>Mount an authentic dirt-bike frame on a full-tilt motion platform. Race through recreated Omani desert
+              wadis and mountain passes. Endorsed by local off-road rally champions.</p>
+            <ul class="sim-specs">
+              <li><span>Frame</span> Real KTM/Husqvarna body</li>
+              <li><span>Motion</span> Dynamic lean platform</li>
+              <li><span>Screens</span> Triple 32" ultrawide</li>
+              <li><span>Tracks</span> Oman Rally, Dakar stages</li>
+              <li><span>Software</span> MXGP 2024, Dakar Desert</li>
+            </ul>
+            <div class="sim-price">From <strong>6 OMR</strong> / 30 min</div>
+            <a href="#pricing" class="btn-primary">Book Now</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE / WHY US -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">The TamiSim Difference</div>
+        <h2 class="section-title">Why <span class="gradient-text">Thousands</span> Choose Us</h2>
+      </div>
+      <div class="exp-grid">
+        <div class="exp-card">
+          <div class="exp-icon">🏟️</div>
+          <h4>500 m² Facility</h4>
+          <p>Our spacious Muscat venue is designed for immersion — custom lighting rigs, acoustic panels, and dedicated
+            pit-lane briefing bays.</p>
+        </div>
+        <div class="exp-card">
+          <div class="exp-icon">🔧</div>
+          <h4>Daily Calibration</h4>
+          <p>Every simulator is professionally tuned before opening. Force feedback, motion curves, and screen alignment
+            checked by certified technicians.</p>
+        </div>
+        <div class="exp-card">
+          <div class="exp-icon">🎓</div>
+          <h4>Coaching Available</h4>
+          <p>Book a 1-on-1 session with an FIA-certified coach. Improve lap times, learn racing lines, or get your first
+            flight lesson — virtually.</p>
+        </div>
+        <div class="exp-card">
+          <div class="exp-icon">🏆</div>
+          <h4>Monthly Championships</h4>
+          <p>Compete in our ranked online &amp; in-person championships. Winners earn prizes, trophies, and exclusive
+            TamiSim Pro memberships.</p>
+        </div>
+        <div class="exp-card">
+          <div class="exp-icon">🎂</div>
+          <h4>Birthday Packages</h4>
+          <p>Make it unforgettable. Private room hire, custom race liveries with your name, catering options, and a
+            winner's podium photo shoot.</p>
+        </div>
+        <div class="exp-card">
+          <div class="exp-icon">🏢</div>
+          <h4>Corporate Events</h4>
+          <p>Team-building, client entertainment, product launches. We handle everything from catering to leaderboard
+            branding — fully customised.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS COUNTER -->
+  <section id="stats">
+    <div class="stats-bg"></div>
+    <div class="container stats-inner">
+      <div class="stat-item"><span class="stat-num" data-target="15">0</span><span>+</span>
+        <p>Professional Simulators</p>
+      </div>
+      <div class="stat-item"><span class="stat-num" data-target="50000">0</span><span>+</span>
+        <p>Sessions Completed</p>
+      </div>
+      <div class="stat-item"><span class="stat-num" data-target="320">0</span><span>+</span>
+        <p>Corporate Clients</p>
+      </div>
+      <div class="stat-item"><span class="stat-num" data-target="4">0</span><span></span>
+        <p>Years of Excellence</p>
+      </div>
+      <div class="stat-item"><span class="stat-num" data-target="98">0</span><span>%</span>
+        <p>5-Star Reviews</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Packages</div>
+        <h2 class="section-title">Choose Your <span class="gradient-text">Plan</span></h2>
+        <p class="section-sub">Flexible pricing for individuals, families, and corporate teams. All prices in Omani
+          Rials (OMR).</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <div class="price-label">Starter</div>
+          <div class="price-amount">5 <span>OMR</span></div>
+          <div class="price-per">per 30 minutes</div>
+          <ul class="price-features">
+            <li>✅ Any single simulator</li>
+            <li>✅ Walk-in booking</li>
+            <li>✅ Basic coaching tips</li>
+            <li>✅ Personal leaderboard entry</li>
+            <li>❌ Multi-simulator access</li>
+            <li>❌ Recorded session data</li>
+          </ul>
+          <a href="#contact" class="btn-ghost full-w">Book Starter</a>
+        </div>
+        <div class="price-card price-featured">
+          <div class="price-ribbon">Best Value</div>
+          <div class="price-label">Pro Racer</div>
+          <div class="price-amount">18 <span>OMR</span></div>
+          <div class="price-per">per 2 hours</div>
+          <ul class="price-features">
+            <li>✅ Unlimited simulator switching</li>
+            <li>✅ Priority booking</li>
+            <li>✅ 30-min coaching session</li>
+            <li>✅ Full telemetry data</li>
+            <li>✅ Session video recording</li>
+            <li>✅ 10% merchandise discount</li>
+          </ul>
+          <a href="#contact" class="btn-primary full-w">Book Pro Racer</a>
+        </div>
+        <div class="price-card">
+          <div class="price-label">Corporate</div>
+          <div class="price-amount">Custom</div>
+          <div class="price-per">tailored quote</div>
+          <ul class="price-features">
+            <li>✅ Private venue hire</li>
+            <li>✅ Branded leaderboards</li>
+            <li>✅ Dedicated event manager</li>
+            <li>✅ Catering coordination</li>
+            <li>✅ Custom race liveries</li>
+            <li>✅ Post-event analytics report</li>
+          </ul>
+          <a href="#contact" class="btn-ghost full-w">Get a Quote</a>
+        </div>
+      </div>
+      <p class="pricing-note">💳 We accept Cash, Card, and Apple Pay. Loyalty programme coming soon!</p>
+    </div>
+  </section>
+
+  <!-- EVENTS -->
+  <section id="events">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">What's On</div>
+        <h2 class="section-title">Upcoming <span class="gradient-text">Events</span></h2>
+      </div>
+      <div class="events-grid">
+        <div class="event-card">
+          <div class="event-date"><span>15</span>Jun</div>
+          <div class="event-info">
+            <h4>🏆 TamiSim Grand Prix — Summer Edition</h4>
+            <p>Our flagship monthly F1 championship. 32 drivers compete across 3 rounds for the coveted TamiSim GP
+              Trophy and 50 OMR prize.</p>
+            <div class="event-tags"><span>Racing</span><span>Open to All</span><span>Prize Pool</span></div>
+          </div>
+        </div>
+        <div class="event-card">
+          <div class="event-date"><span>22</span>Jun</div>
+          <div class="event-info">
+            <h4>✈️ Oman Aviation Day — Fly the Hajar</h4>
+            <p>Celebrate Omani aviation heritage. Fly recreated routes over the Hajar Mountains and Muscat Corniche in
+              our full-motion flight simulator.</p>
+            <div class="event-tags"><span>Flight</span><span>Family Friendly</span><span>Free Entry</span></div>
+          </div>
+        </div>
+        <div class="event-card">
+          <div class="event-date"><span>29</span>Jun</div>
+          <div class="event-info">
+            <h4>🏍️ Wadi Rally Night — Off-Road Challenge</h4>
+            <p>Race through recreated Omani wadi terrains on our motorbike simulators. Fastest combined time across 3
+              stages wins.</p>
+            <div class="event-tags"><span>Moto</span><span>Night Event</span><span>Prize Pool</span></div>
+          </div>
+        </div>
+        <div class="event-card">
+          <div class="event-date"><span>06</span>Jul</div>
+          <div class="event-info">
+            <h4>🥽 VR Battle Royale — Season 3 Launch</h4>
+            <p>New season of our free-roam VR team battles. Form squads of 4 and compete through 5 rounds of sci-fi
+              arena combat.</p>
+            <div class="event-tags"><span>VR</span><span>Teams</span><span>Season Launch</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Reviews</div>
+        <h2 class="section-title">What Oman Says About <span class="gradient-text">TamiSim</span></h2>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Absolutely mind-blowing experience! The F1 simulator feels 100% real. My kids and I spent 3 hours and
+            didn't want to leave. Best entertainment in Muscat hands down."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">KA</div>
+            <div><strong>Khalid Al-Amri</strong><span>Muscat, Oman</span></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"We booked TamiSim for our company team-building day. The staff were incredibly professional, the event was
+            seamless, and everyone left buzzing. Will definitely repeat."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">SR</div>
+            <div><strong>Sarah Robertson</strong><span>HR Manager, Muscat</span></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"As a real pilot, I was skeptical about the flight sim. I was proven wrong — the motion, instruments, and
+            visuals are incredibly authentic. The Muscat approach had me emotional!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">FA</div>
+            <div><strong>Capt. Fahad Al-Balushi</strong><span>Commercial Pilot, Oman Air</span></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"The VR arena is next level! My whole group of 4 played for two hours in the battle royale. The haptic
+            suits make it insanely real. This is the future of entertainment in Oman."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">MA</div>
+            <div><strong>Mohammed Al-Zadjali</strong><span>Salalah, Oman</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="section-tag">Find Us</div>
+          <h2 class="section-title">Visit <span class="gradient-text">TamiSim</span></h2>
+          <div class="contact-details">
+            <div class="cd-item"><span class="cd-icon">📍</span>
+              <div><strong>Location</strong>
+                <p>Al Khuwair, Muscat, Oman<br />Near Al Mouj Roundabout</p>
+              </div>
+            </div>
+            <div class="cd-item"><span class="cd-icon">🕐</span>
+              <div><strong>Opening Hours</strong>
+                <p>Sat–Wed: 10:00 AM – 12:00 AM<br />Thu–Fri: 10:00 AM – 2:00 AM</p>
+              </div>
+            </div>
+            <div class="cd-item"><span class="cd-icon">📞</span>
+              <div><strong>Phone / WhatsApp</strong>
+                <p>+968 9200 1234</p>
+              </div>
+            </div>
+            <div class="cd-item"><span class="cd-icon">📧</span>
+              <div><strong>Email</strong>
+                <p>hello@tamisim.om</p>
+              </div>
+            </div>
+            <div class="cd-item"><span class="cd-icon">🌐</span>
+              <div><strong>Social Media</strong>
+                <p>@TamiSimOman on Instagram, TikTok &amp; X</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contactForm">
+            <h3>Send a Message</h3>
+            <div class="form-row">
+              <div class="form-group"><label>Full Name</label><input type="text" id="fname"
+                  placeholder="Ahmed Al-Rashdi" required /></div>
+              <div class="form-group"><label>Phone / WhatsApp</label><input type="tel" id="fphone"
+                  placeholder="+968 XXXX XXXX" /></div>
+            </div>
+            <div class="form-group"><label>Email</label><input type="email" id="femail" placeholder="you@example.com"
+                required /></div>
+            <div class="form-group"><label>Enquiry Type</label>
+              <select id="ftype">
+                <option value="">Select…</option>
+                <option>Individual Booking</option>
+                <option>Group / Birthday Party</option>
+                <option>Corporate Event</option>
+                <option>Championship Registration</option>
+                <option>General Enquiry</option>
+              </select>
+            </div>
+            <div class="form-group"><label>Message</label><textarea id="fmsg" rows="4"
+                placeholder="Tell us about your experience…"></textarea></div>
+            <button type="submit" class="btn-primary full-w" id="formSubmit">Send Message 🚀</button>
+            <p class="form-success" id="formSuccess">✅ Message sent! We'll get back to you within 2 hours.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="logo">TAMI<span>SIM</span></div>
+        <p>Oman's premier simulator gaming destination. Racing. Flight. VR. Adventure.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="TikTok">🎵</a>
+          <a href="#" aria-label="X">🐦</a>
+          <a href="#" aria-label="YouTube">▶️</a>
+          <a href="#" aria-label="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h5>Simulators</h5>
+        <a href="#sim-racing">F1 Racing</a>
+        <a href="#sim-flight">Flight Sim</a>
+        <a href="#sim-vr">VR Arena</a>
+        <a href="#sim-moto">Desert Rally Moto</a>
+      </div>
+      <div class="footer-links">
+        <h5>Company</h5>
+        <a href="#about">About Us</a>
+        <a href="#events">Events</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-links">
+        <h5>Legal</h5>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Safety Guidelines</a>
+        <a href="#">Refund Policy</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 TamiSim LLC. All rights reserved. Muscat, Sultanate of Oman 🇴🇲</p>
+    </div>
+  </footer>
+
+  <a href="#hero" class="back-to-top" id="backToTop">↑</a>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
